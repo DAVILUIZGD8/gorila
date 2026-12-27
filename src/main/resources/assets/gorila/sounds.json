@@ -1,0 +1,10 @@
+{
+ "musica": {
+  "sounds": [
+   {
+    "name": "gorila:musica",
+    "stream": true
+   }
+  ]
+ }
+}
